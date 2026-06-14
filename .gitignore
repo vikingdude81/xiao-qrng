@@ -1,0 +1,5 @@
+entropy.bin
+xiao_hw_results/
+__pycache__/
+*.pyc
+.vscode/
